@@ -1,4 +1,5 @@
 [Pytorch DistributedDataParallel（DDP）教程一：快速入门理论篇](https://www.cnblogs.com/liyier/p/18135209)
+
 [Pytorch DistributedDataParallel（DDP）教程二：快速入门实践篇](https://www.cnblogs.com/liyier/p/18136458)
 
 PyTorch 多卡分布式训练：
