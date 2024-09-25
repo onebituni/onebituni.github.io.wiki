@@ -6,3 +6,9 @@ PyTorch 多卡分布式训练：
 https://howardlau.me/programming/pytorch-distributed-data-parallel.html
 
 [Pytorch 分布式训练](https://www.cnblogs.com/sddai/p/17451240.html)
+
+
+https://www.cvmart.net/community/detail/1424
+
+
+https://www.cnblogs.com/horolee/p/DP_DDP.html
