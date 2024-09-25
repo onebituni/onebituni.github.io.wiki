@@ -28,3 +28,7 @@ https://www.cnblogs.com/horolee/p/DP_DDP.html
 
 【一文搞懂大模型在多 GPU 环境的分布式训练！】
 https://www.51cto.com/article/797003.html
+
+
+「新生手册」：PyTorch 分布式训练
+https://www.cvmart.net/community/detail/4549
