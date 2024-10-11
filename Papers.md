@@ -34,3 +34,12 @@ https://mp.weixin.qq.com/s/cCWotBgRGefK-I_r-5ZUzQ
 
 13.  CVPR 2024 | 北大华为提出OVMR：基于多模态融合的SOTA开放词汇识别
 Open-Vocabulary Recognition with Multi-Modal References
+
+
+14. Stable Diffusion 3 论文及源码概览
+https://zhouyifan.net/2024/07/14/20240703-SD3/
+
+
+
+
+
