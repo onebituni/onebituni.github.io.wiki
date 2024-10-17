@@ -10,6 +10,13 @@ https://www.toutiao.com/article/7217124054761865768/?app=news_article&use_new_st
 https://juejin.cn/post/7084409806492008456
 
 
+大模型基础架构的变革：剖析Transformer的挑战者（上）_RetNet_机制_推理
+https://www.sohu.com/a/753569594_121147627
+
+
+《多模态深度学习》2023最全综述全书翻译，建议收藏
+https://zhuanlan.zhihu.com/p/604955472
+
 
 Transformer
 李宏毅， Hung yi Lee
